@@ -1,13 +1,13 @@
 {
   "appEnabled": true,
   "maintenanceMessage": "App is temporarily paused for an update. Please check back soon.",
-  "announcementText": "PromptPix AI v1.6 is out! Fixed Hanuman ji art (pose-aware + template) and exact 9:16 / 16:9 / 3:4 / 4:3 sizing on all engines.",
+  "announcementText": "PromptPix AI v1.7 is out! Upgraded Hanuman ji visual prompt (clean-shaven face, spherical golden gada, athletic pose) & exact 9:16 sizing.",
   "ownerSupportUrl": "",
   "dailyFreeLimit": 0,
   "lockEngineKeys": false,
   "watermarkEnabled": false,
   "watermarkText": "PromptPix AI",
   "minVersionCode": 1,
-  "latestVersionName": "1.6.0",
-  "updateUrl": "https://drive.google.com/file/d/1N1Y2PTnSJvZTOD_2qN3Yt9rMOrucFbzK/view?usp=drivesdk"
+  "latestVersionName": "1.7.0",
+  "updateUrl": "https://drive.google.com/file/d/1VTIVeWB8v175hiAXM_xR-PyyuRMpLhGi/view?usp=drivesdk"
 }
