@@ -1,13 +1,13 @@
 {
   "appEnabled": true,
   "maintenanceMessage": "App is temporarily paused for an update. Please check back soon.",
-  "announcementText": "Welcome to PromptPix AI v1.5! Try Hindu Deity Iconography & Leonardo Phoenix 1.0 in Settings.",
+  "announcementText": "PromptPix AI v1.6 is out! Fixed Hanuman ji art (pose-aware + template) and exact 9:16 / 16:9 / 3:4 / 4:3 sizing on all engines.",
   "ownerSupportUrl": "",
   "dailyFreeLimit": 0,
   "lockEngineKeys": false,
   "watermarkEnabled": false,
   "watermarkText": "PromptPix AI",
   "minVersionCode": 1,
-  "latestVersionName": "1.5.0",
-  "updateUrl": "https://drive.google.com/file/d/1al-nkWmPJt6b-WvSGypHa9nUQzIwoajg/view?usp=drivesdk"
+  "latestVersionName": "1.6.0",
+  "updateUrl": "https://drive.google.com/file/d/1N1Y2PTnSJvZTOD_2qN3Yt9rMOrucFbzK/view?usp=drivesdk"
 }
